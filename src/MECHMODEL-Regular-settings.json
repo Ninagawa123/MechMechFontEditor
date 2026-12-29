@@ -1,0 +1,512 @@
+{
+  "format": "mechmodel-editor",
+  "version": 1,
+  "font": {
+    "family": "MECHMODEL",
+    "style": "Regular",
+    "version": "1.000"
+  },
+  "global": {
+    "stroke": 145,
+    "bar_ratio": 0.8,
+    "chamfer_body": 100,
+    "chamfer_small": 0,
+    "chamfer_counter": 35,
+    "curve": 16,
+    "curve_tip": 0,
+    "curve_inner": 0,
+    "long_edge": 1.64,
+    "max_angle": 100,
+    "bar_step": 40,
+    "stencil_auto": 0,
+    "stencil_pos": 0.5,
+    "stencil_gap": 24,
+    "width_follow": 1,
+    "digit_width": 366,
+    "terminal": 1.55,
+    "notch": 0.345,
+    "slab_stem": 1.15,
+    "sidebearing": 0.49,
+    "space": 260
+  },
+  "spacing": {
+    "mode": "proportional",
+    "mono_width": 600,
+    "kern_strength": 1,
+    "kern_max": 1,
+    "kern_min_gap": 0.3,
+    "kern_in_mono": 0,
+    "fit": "ink",
+    "fit_digits": 0
+  },
+  "glyphs": {
+    "question": {
+      "corners": [
+        {
+          "x": 0.31784,
+          "y": 408,
+          "hole": false,
+          "mode": "body",
+          "value": 0
+        },
+        {
+          "x": 1,
+          "y": 358,
+          "hole": false,
+          "mode": "none",
+          "value": 0
+        }
+      ]
+    },
+    "seven": {
+      "lsb": -10,
+      "rsb": 10
+    },
+    "four": {
+      "lsb": 5,
+      "rsb": -5
+    }
+  },
+  "kerning": [
+    {
+      "l": "A",
+      "r": "V",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "W",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "Y",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "T",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "C",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "G",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "O",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "Q",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "U",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "'",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "A",
+      "r": "\"",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "W",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "Y",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "F",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "P",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "K",
+      "r": "O",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "K",
+      "r": "C",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "T",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "V",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "W",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "Y",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "O",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "U",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "'",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "L",
+      "r": "\"",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "R",
+      "r": "T",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "R",
+      "r": "V",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "R",
+      "r": "W",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "R",
+      "r": "Y",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": "O",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": "C",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": "G",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": "Q",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": "O",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": "C",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": "G",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "W",
+      "r": "O",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "Y",
+      "r": "O",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "Y",
+      "r": "C",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "O",
+      "r": "V",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "O",
+      "r": "W",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "O",
+      "r": "Y",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "O",
+      "r": "T",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "O",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "O",
+      "r": "X",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "C",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "D",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "D",
+      "r": "V",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "D",
+      "r": "Y",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "D",
+      "r": "W",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": ".",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": ",",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": ":",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": ";",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "T",
+      "r": "-",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": ".",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": ",",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": ":",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "V",
+      "r": "-",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "W",
+      "r": ".",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "W",
+      "r": ",",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "Y",
+      "r": ".",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "Y",
+      "r": ",",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "Y",
+      "r": ":",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "Y",
+      "r": "-",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "F",
+      "r": ".",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "F",
+      "r": ",",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "P",
+      "r": ".",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "P",
+      "r": ",",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "'",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    },
+    {
+      "l": "\"",
+      "r": "A",
+      "v": 0,
+      "auto": true
+    }
+  ],
+  "kernDefaults": 1,
+  "rev": 3
+}
